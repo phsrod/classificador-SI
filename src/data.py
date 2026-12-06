@@ -1,0 +1,1 @@
+# Ler wdbc.data, dar nome às 32 colunas e devolver X com as 30 medidas e y com o diagnóstico (B = 0, M = 1).

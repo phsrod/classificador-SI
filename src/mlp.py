@@ -1,0 +1,1 @@
+# Pipeline com StandardScaler e MLPClassifier, rodar a validação cruzada estratificada e exibir as métricas.
